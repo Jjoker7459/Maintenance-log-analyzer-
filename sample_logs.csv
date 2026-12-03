@@ -1,0 +1,12 @@
+equipment_id,equipment_name,task,last_service_date,interval_days,notes
+P-101,Transfer Pump P-101,Inspect seals and bearings,2026-11-02,30,High-use pump
+P-102,Transfer Pump P-102,Inspect seals and bearings,2026-11-20,30,
+C-204,Air Compressor C-204,Change oil and filters,2026-10-15,90,
+C-205,Air Compressor C-205,Change oil and filters,2026-11-25,90,
+M-310,Mixer M-310,Lubricate gearbox,2026-09-28,60,Warranty check due
+M-311,Mixer M-311,Lubricate gearbox,2026-11-28,60,
+B-120,Boiler B-120,Inspect safety valve,2026-06-01,180,Annual inspection
+CV-55,Conveyor CV-55,Check belt tension and tracking,2026-11-30,14,
+CH-77,Chiller CH-77,Clean condenser coils,2026-11-10,45,
+F-210,Dust Collector F-210,Replace filter bags,2026-11-15,30,
+V-402,Storage Vessel V-402,Inspect pressure relief valve,2026-12-01,90,
